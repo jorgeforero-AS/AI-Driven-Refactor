@@ -1,0 +1,15 @@
+{
+  "name": "ai-driven-refactor",
+  "version": "1.0.0",
+  "description": "Playwright legacy test migrated to Page Object Model (POM) using AI assistance",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:legacy": "playwright test legacy/login.spec.js",
+    "test:refactored": "playwright test refactored/tests/login.spec.js",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0"
+  }
+}
